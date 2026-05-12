@@ -1,0 +1,6 @@
+{
+  "name": "CivicSense",
+  "description": "A smart city governance platform for reporting issues, monitoring city stats, and citizen engagement.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
